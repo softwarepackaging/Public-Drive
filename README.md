@@ -75,6 +75,6 @@ replacing `E:\filename` with the file on your stick. The result should match the
 
 - **Help with your stick:** send us an eBay message from your order.
 - **Privacy:** see our [privacy notice](PRIVACY.md), which also explains how to make a data protection complaint.
-- **Licensing of this repository:** see [LICENSE.md](LICENSE.md).
+- **Licensing of this repository:** see [LICENSE.md](LICENSE.md](https://github.com/softwarepackaging/Public-Drive/blob/main/LICENSE.MD).
 
 Software Packaging Limited · Registered in England and Wales · Company no. [company number]
