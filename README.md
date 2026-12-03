@@ -6,8 +6,8 @@ This repository is the public information point for USB sticks sold by Software 
 
 Here you will find, for every product and version we sell:
 
-what is on the stick and where it came from
-the licence for each program
-the source code, or exact directions to it
-the checksum, so you can confirm your copy is genuine
-whether that version still receives security updates
+- What is on the stick and where it came from
+- The licence for each program
+- The source code, or exact directions to it
+- The checksum, so you can confirm your copy is genuine
+- Whether that version still receives security updates
