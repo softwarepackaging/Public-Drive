@@ -1,7 +1,5 @@
 # [Product name] [version]
 
-> Copy this folder for each product and version, rename it `products/<product>/<version>/`, and fill in every [bracket]. Delete this line.
-
 | | |
 |---|---|
 | **Product** | [Product name] |
