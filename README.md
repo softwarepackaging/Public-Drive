@@ -16,7 +16,7 @@ Here you will find, for every product and version we sell:
 
 ## Find your product
 
-Open the [`products`](products/) folder, then the folder for your product and version. For example:
+Open the [`products`](https://github.com/softwarepackaging/Public-Drive/tree/afbf8a95bcc557f274f62575036f16aa452af38a/Products) folder, then the folder for your product and version. For example:
 
 ```
 products/
