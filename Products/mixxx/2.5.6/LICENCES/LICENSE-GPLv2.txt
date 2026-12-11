@@ -1,0 +1,32 @@
+MIXXX 2.5.6 — LICENCE AND TRADEMARK NOTES
+Software Packaging Limited — internal master-copy record (SP-PRO-001 §5.3)
+
+LICENCE
+ - Mixxx is free, open-source software under the GNU General Public License,
+   version 2 or later (GPL-2.0-or-later).
+ - The full licence text is saved alongside this note as:
+     LICENCES/LICENSE-GPLv2.txt
+ - The GPL also ships inside the program itself (Help > About > Licenses, and
+   in the installed program folder). The Windows download is a single .msi
+   installer, so the licence is packaged inside it rather than shown as a
+   separate file next to the download — this is normal and expected.
+
+COPYLEFT / SOURCE CODE
+ - GPL is copyleft, so we must make the complete source code available.
+ - Mixxx's source for this exact version is published by the project on
+   GitHub at the v2.5.6 release tag.
+ - Our insert card's written offer and QR code point buyers to our GitHub
+   repository folder (mixxx/2.5.6) for the licence and source directions.
+
+TRADEMARK
+ - "Mixxx" is the project's name. No active trademark policy was found
+   (a US trademark application was filed in 2014 and abandoned in 2015).
+   The project is now run by Mixxx e.V.
+ - We use the name only descriptively to identify the unmodified software.
+ - Do NOT use the Mixxx logo on the stick, label, packaging or listing.
+
+WHAT GOES ON THE STICK (application stick)
+ - Format exFAT, drive name MIXXX-2.5.6.
+ - Copy the official Windows (.msi) and macOS (.dmg) installers only.
+ - Add nothing else. The licence and source reach the buyer via the insert
+   card -> our GitHub repository.
