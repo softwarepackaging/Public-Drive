@@ -16,7 +16,8 @@
 | File | SHA-256 checksum |
 |---|---|
 | Windows .msi [Mixxx-2.5.6-win64.msi] | checksum — 0D1F01A1F5C2E4D4180CD462E60365D0230B405808E7BD2B6625B62A53A29C72 |
-| [macOS .dmg filename] | [checksum — fill in] |
+| [macOS ARM .dmg filename] | [checksum — fill in] |
+| [macOS Intel .dmg filename] | [checksum — fill in] |
 
 The files are exactly as published by the Mixxx project, without changes. To check your copy, see [Check your stick is genuine](https://github.com/softwarepackaging/Public-Drive/blob/main/README.md#check-your-stick-is-genuine).
 
