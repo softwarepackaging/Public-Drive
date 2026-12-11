@@ -7,7 +7,7 @@
 | **Official website** | https://mixxx.org |
 | **Downloaded from** | https://mixxx.org/download/ (official) |
 | **Download date** | [11/12/2026] |
-| **Licence** | GPL-2.0-or-later — full text in [`LICENCES`](Products/mixxx/2.5.6/LICENCES) |
+| **Licence** | GPL-2.0-or-later — full text in [`LICENCES`](https://github.com/softwarepackaging/Public-Drive/tree/165190eeffa6e21bff76a2ff5bcc581de398db2a/Products/mixxx/2.5.6/LICENCES) |
 | **Stick type** | Application stick |
 | **Security updates** | Yes — current stable release; we supply the latest stable version |
 
