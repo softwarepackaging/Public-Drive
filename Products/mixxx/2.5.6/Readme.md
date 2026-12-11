@@ -23,7 +23,7 @@ The files are exactly as published by the Mixxx project, without changes. To che
 ## Source code
 
 - The complete source code for this version is published by the Mixxx project on GitHub at the `2.5.6` release tag: https://github.com/mixxxdj/mixxx/releases/tag/2.5.6
-- This version is also covered by our written offer: see [Source code](../../README.md#source-code) for how to request it.
+- This version is also covered by our written offer: see [Source code](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) for how to request it.
 
 ## Trademark notice
 
