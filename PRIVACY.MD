@@ -8,7 +8,7 @@ This notice explains what personal information we use, why, and your rights. We 
 
 Software Packaging Limited (company number [company number]) sells open-source software on USB sticks, mainly through eBay. We are the data controller for the information described here. eBay is a separate controller for the information on its platform and has its own privacy notice.
 
-- **Contact:** [contact email], or send us an eBay message
+- **Contact:** support@softwarepackaging.co.uk, or send us an eBay message
 - **ICO registration number:** [ICO registration number]
 
 ## What we use, why, and for how long
