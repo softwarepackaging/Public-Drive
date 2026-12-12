@@ -1,6 +1,6 @@
 # Privacy notice
 
-**Software Packaging Limited** · Last updated: 3 December 2026
+**Software Packaging Limited** · Last updated: 12 December 2026
 
 This notice explains what personal information we use, why, and your rights. We keep it short because we use very little.
 
