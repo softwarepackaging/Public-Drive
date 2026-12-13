@@ -11,16 +11,16 @@ where to get the complete source code.
 
 | Game | Version | Licence | Official source |
 | --- | --- | --- | --- |
-| SuperTux | 0.7.0 | GNU GPL v3 | https://github.com/SuperTux/supertux |
-| SuperTuxKart | 1.5 | GNU GPL v3 (assets CC-BY-SA) | https://github.com/supertuxkart/stk-code |
-| Pingus | 0.7.6 | GNU GPL v3 | https://github.com/Pingus/pingus |
-| Neverball (+ Neverputt) | 1.6.0 | GNU GPL v2 | https://github.com/Neverball/neverball |
-| Enigma | 1.30 | GNU GPL v2 | https://github.com/Enigma-Game/Enigma |
-| Rocks'n'Diamonds | 4.4.0.6 | GNU GPL v2 | https://git.artsoft.org/rocksndiamonds.git |
-| Stunt Rally | 3.1 | GNU GPL v3 | https://github.com/stuntrally/stuntrally3 |
-| Hedgewars | 1.0.0 | GNU GPL v2 | https://github.com/hedgewars/hw |
-| Teeworlds | 0.7.5 | zlib-style; content CC-BY-SA 3.0 | https://github.com/teeworlds/teeworlds |
-| Kiki the Nanobot | 1.0.3 | Public domain | https://kiki.sourceforge.net/ |
+| SuperTux | 0.7.0 | GNU GPL v3 | https://supertuxkart.net/Download |
+| SuperTuxKart | 1.5 | GNU GPL v3 (assets CC-BY-SA) | https://www.supertux.org/download |
+| Pingus | 0.7.6 | GNU GPL v3 | https://pingus.seul.org/download.html |
+| Neverball (+ Neverputt) | 1.6.0 | GNU GPL v2 | https://neverball.org/download |
+| Enigma | 1.30 | GNU GPL v2 | https://enigma.nongnu.org/download.html |
+| Rocks'n'Diamonds | 4.4.0.6 | GNU GPL v2 | https://www.artsoft.org/rocksndiamonds/download/ |
+| Stunt Rally | 3.1 | GNU GPL v3 | https://sourceforge.net/projects/stuntrally/ |
+| Hedgewars | 1.0.0 | GNU GPL v2 | https://www.hedgewars.org/download.html |
+| Teeworlds | 0.7.5 | zlib-style; content CC-BY-SA 3.0 | https://www.teeworlds.com/?page=downloads |
+| Kiki the Nanobot | 1.0.3 | Public domain | https://sourceforge.net/projects/kiki/ |
 
 ## Licences
 
