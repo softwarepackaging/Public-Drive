@@ -1,0 +1,22 @@
+Creative Commons content licences
+==================================
+
+Some games in this collection use the GPL for their program code but release
+their artwork, music and other content under a Creative Commons
+Attribution-ShareAlike (CC-BY-SA) licence. These are free to distribute,
+provided the original authors are credited and any changes are shared under
+the same terms.
+
+Games affected:
+  - SuperTuxKart  -  assets under CC-BY-SA (see the game's "data" / "licenses"
+                     folder and https://github.com/supertuxkart/stk-code)
+  - Teeworlds     -  content under CC-BY-SA 3.0 (see the Teeworlds download and
+                     https://github.com/teeworlds/teeworlds)
+
+The full Creative Commons legal text is published by Creative Commons at:
+  CC-BY-SA 3.0:  https://creativecommons.org/licenses/by-sa/3.0/legalcode
+  CC-BY-SA 4.0:  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+We do not modify the games, so the authors' own credits (shown in-game and in
+the included data files) satisfy the attribution requirement. We do not use any
+project logos.

@@ -1,0 +1,11 @@
+Kiki the Nanobot - Public Domain
+================================
+
+Kiki the Nanobot was released into the public domain by its developer
+(Thorsten Kohnhorst, "Monsterkodi") and contributors. Public domain means
+there are no copyright restrictions on use or redistribution.
+
+Project site: https://kiki.sourceforge.net/
+
+For reference, the project's own readme/manual (included with the download)
+states the public-domain status.
