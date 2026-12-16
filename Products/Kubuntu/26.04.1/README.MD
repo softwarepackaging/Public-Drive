@@ -27,7 +27,7 @@ Kubuntu is built from thousands of open-source packages. There is no single sour
 - Full archive: https://archive.ubuntu.com/ubuntu/ (source packages under `/pool/`; UK mirror https://gb.archive.ubuntu.com/ubuntu/)
 - On a running system: `apt-get source <packagename>`
 
-This version is also covered by our written offer: see [Source code](../../README.md#source-code) for how to request it.
+This version is also covered by our written offer: see [Source code](https://github.com/softwarepackaging/Public-Drive/blob/main/README.md) for how to request it.
 
 ## Trademark notice
 
