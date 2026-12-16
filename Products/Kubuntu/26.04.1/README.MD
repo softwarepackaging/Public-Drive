@@ -7,7 +7,7 @@
 | **Official website** | https://kubuntu.org |
 | **Downloaded from** | https://kubuntu.org/download/ (official) |
 | **Download date** | 16/12/2026 |
-| **Licence** | Free/open-source — predominantly GPL-2.0 and GPL-3.0, with LGPL, BSD, MIT and Apache — full GPL texts in [`LICENCES`](LICENCES/) |
+| **Licence** | Free/open-source — predominantly GPL-2.0 and GPL-3.0, with LGPL, BSD, MIT and Apache — full GPL texts in [`LICENCES`](https://github.com/softwarepackaging/Public-Drive/tree/main/Products/Kubuntu/26.04.1/LICENSES) |
 | **Stick type** | Bootable stick |
 | **Security updates** | Supported until April 2029 (Kubuntu 26.04 LTS; underlying Ubuntu base up to 5 years, ~10 with free Ubuntu Pro) |
 
