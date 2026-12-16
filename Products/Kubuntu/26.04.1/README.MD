@@ -17,7 +17,7 @@
 |---|---|
 | kubuntu-26.04.1-desktop-amd64.iso | 831E4D4BB85098339BA43D3502CD6619B27E76DAF37246A084CD68A6413090B8 |
 
-The image is exactly as published by the Kubuntu/Ubuntu project, without changes. To check your copy, see [Check your stick is genuine](../../README.md#check-your-stick-is-genuine).
+The image is exactly as published by the Kubuntu/Ubuntu project, without changes. To check your copy, see [Check your stick is genuine](https://github.com/softwarepackaging/Public-Drive/blob/main/README.md).
 
 ## Source code
 
