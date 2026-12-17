@@ -19,7 +19,7 @@
 |---|---|
 | ReactOS-0.4.16-i386.iso | 6f15ca6e1edf5527b8489958d16c54f0da0e7948c305d7c89e74687c6cbf6855 |
 
-The image is exactly as published by the ReactOS project, without changes. Because this is a bootable image written directly to the stick, no extra files are added to it; the licence text is included inside the image. To check your copy, see [Check your stick is genuine](../../README.md#check-your-stick-is-genuine).
+The image is exactly as published by the ReactOS project, without changes. Because this is a bootable image written directly to the stick, no extra files are added to it; the licence text is included inside the image. To check your copy, see [Check your stick is genuine](https://github.com/softwarepackaging/Public-Drive/blob/main/README.md).
 
 ## Source code
 
