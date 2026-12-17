@@ -30,7 +30,7 @@ ReactOS is free/open-source software. The complete corresponding source code for
 
 (The source archive is the program's code, for developers — it is not the bootable system on this stick.)
 
-This version is also covered by our written offer: see [Source code](../../README.md#source-code) for how to request it.
+This version is also covered by our written offer: see [Source code](https://github.com/softwarepackaging/Public-Drive/blob/main/README.md) for how to request it.
 
 ## Trademark notice
 
