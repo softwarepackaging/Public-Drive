@@ -17,9 +17,7 @@
 
 | File | SHA-256 checksum |
 |---|---|
-| [ClamAV Windows installer —  clamav-1.5.5.win.win32.msi] 
-   | 49CCDDE4B1FC313FE3EE0AC2F6C5EA3427ACD12AC459BACA6F1A51438897381D
- |
+| ClamAV Windows installer —  clamav-1.5.5.win.win32.msi | 49CCDDE4B1FC313FE3EE0AC2F6C5EA3427ACD12AC459BACA6F1A51438897381D |
 
 The files are exactly as published by the ClamAV project (Cisco), without changes. The project also publishes a signature file (`.sig`) for the source tarball, so the download can be GPG-verified as well. To check your copy, see [Check your stick is genuine](../../README.md#check-your-stick-is-genuine).
 
