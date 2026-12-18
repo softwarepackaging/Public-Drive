@@ -6,7 +6,7 @@
 | **Version** | 1.5.5 (latest stable) |
 | **Official website** | https://www.clamav.net |
 | **Downloaded from** | https://www.clamav.net/downloads (official) |
-| **Download date** | 17/12/2026 |
+| **Download date** | 18/12/2026 |
 | **Licence** | GPL-2.0 — full text in [`LICENCES`](LICENCES/) |
 | **Stick type** | Application stick |
 | **Security updates** | Yes — current stable release. Virus signature updates download over the internet via `freshclam`. (The 1.5 line is non-LTS, so no fixed end-of-life date is published yet.) |
@@ -17,7 +17,9 @@
 
 | File | SHA-256 checksum |
 |---|---|
-| [ClamAV Windows installer — clamav-1.5.5.win.arm64.msi   | 3CB67D42D5685928DCE767BA6A40381FD8DA9674502F107DBB19AB235103D7CA |
+| [ClamAV Windows installer —  clamav-1.5.5.win.win32.msi 
+   | 49CCDDE4B1FC313FE3EE0AC2F6C5EA3427ACD12AC459BACA6F1A51438897381D
+ |
 
 The files are exactly as published by the ClamAV project (Cisco), without changes. The project also publishes a signature file (`.sig`) for the source tarball, so the download can be GPG-verified as well. To check your copy, see [Check your stick is genuine](../../README.md#check-your-stick-is-genuine).
 
