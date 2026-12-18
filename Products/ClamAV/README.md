@@ -17,7 +17,7 @@
 
 | File | SHA-256 checksum |
 |---|---|
-| [ClamAV Windows installer —  clamav-1.5.5.win.win32.msi 
+| [ClamAV Windows installer —  clamav-1.5.5.win.win32.msi] 
    | 49CCDDE4B1FC313FE3EE0AC2F6C5EA3427ACD12AC459BACA6F1A51438897381D
  |
 
