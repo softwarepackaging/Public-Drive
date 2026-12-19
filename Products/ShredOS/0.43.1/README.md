@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Product** | ShredOS — bootable secure disk eraser (runs the nwipe wiping tool) |
-| **Version** | [your exact version string — e.g. `v2025.11_28_x86-64_0.40` (nwipe 0.40)] |
+| **Version** | 0.43.1 |
 | **Official website** | https://github.com/PartialVolume/shredos.x86_64 |
 | **Downloaded from** | https://github.com/PartialVolume/shredos.x86_64/releases (official) |
 | **Download date** | 19/12/2026 |
